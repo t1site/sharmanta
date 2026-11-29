@@ -111,6 +111,7 @@ Noun präsidenso president
 Verb priere pray
 Adverb reciproku each other
 Noub reglo rule
+Interjection reveres see you, goodbye
 Prefix re- Again; back to the original state
 Noun sabpräsidenso vice-president
 Preposition sans without
@@ -144,4 +145,3 @@ Interrogative wem what
 Interrogative win who
 Noun worto word
 Numeral zers zero
-Interjection reveres see you, goodbye

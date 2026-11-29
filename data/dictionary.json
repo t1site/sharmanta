@@ -565,6 +565,11 @@
     "translation": "rule"
   },
   {
+    "partOfSpeech": "Interjection",
+    "word": "reveres",
+    "translation": "see you, goodbye"
+  },
+  {
     "partOfSpeech": "Prefix",
     "word": "re-",
     "translation": "Again; back to the original state"
