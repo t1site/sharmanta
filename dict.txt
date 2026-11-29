@@ -28,6 +28,7 @@ Preposition dis of
 Interrogative dov where
 Numeral duos two
 Adjective egala equal
+Noun egzamplo example
 Conjunction ekis as(comparison of equality)
 Noun ekspräsidenso previous-president
 Prefix eks- Previous; former
@@ -40,8 +41,10 @@ Verb fare do, make
 Preposition finos until
 Noun fono sound
 Noun frateko brotherhood
+Noun frazo sentence
 Noun gloro glory
 Verb guide guide, lead
+Verb helpe help
 Noun homo man
 Preposition ins in
 Adjective internaçio international
@@ -105,6 +108,7 @@ Noun povo power
 Noun präsidenso president
 Verb priere pray
 Adverb reciproku each other
+Noub reglo rule
 Prefix re- Again; back to the original state
 Noun sabpräsidenso vice-president
 Preposition sans without
@@ -138,7 +142,3 @@ Interrogative wem what
 Interrogative win who
 Noun worto word
 Numeral zers zero
-Noun frazo sentence
-Noun egzamplo example
-Noub reglo rule
-Verb helpe help

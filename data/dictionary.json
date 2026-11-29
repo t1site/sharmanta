@@ -150,6 +150,11 @@
     "translation": "equal"
   },
   {
+    "partOfSpeech": "Noun",
+    "word": "egzamplo",
+    "translation": "example"
+  },
+  {
     "partOfSpeech": "Conjunction",
     "word": "ekis",
     "translation": "as(comparison of equality)"
@@ -211,6 +216,11 @@
   },
   {
     "partOfSpeech": "Noun",
+    "word": "frazo",
+    "translation": "sentence"
+  },
+  {
+    "partOfSpeech": "Noun",
     "word": "gloro",
     "translation": "glory"
   },
@@ -218,6 +228,11 @@
     "partOfSpeech": "Verb",
     "word": "guide",
     "translation": "guide, lead"
+  },
+  {
+    "partOfSpeech": "Verb",
+    "word": "helpe",
+    "translation": "help"
   },
   {
     "partOfSpeech": "Noun",
@@ -533,6 +548,11 @@
     "partOfSpeech": "Adverb",
     "word": "reciproku",
     "translation": "each other"
+  },
+  {
+    "partOfSpeech": "Noub",
+    "word": "reglo",
+    "translation": "rule"
   },
   {
     "partOfSpeech": "Prefix",
