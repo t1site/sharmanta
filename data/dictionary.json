@@ -60,6 +60,11 @@
     "translation": "this, that"
   },
   {
+    "partOfSpeech": "Verb",
+    "word": "core",
+    "translation": "run"
+  },
+  {
     "partOfSpeech": "Adjective",
     "word": "çaka",
     "translation": "every, all"

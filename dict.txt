@@ -10,6 +10,7 @@ Noun celo sky, heaven
 Numeral cens hundred
 Numeral cens-diks million
 Pronoun ceo this, that
+Verb core run
 Adjective çaka every, all
 Adjective çarmanta beautiful
 Pronoun ço it
@@ -143,4 +144,3 @@ Interrogative wem what
 Interrogative win who
 Noun worto word
 Numeral zers zero
-Verb core run
