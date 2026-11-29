@@ -145,3 +145,10 @@ Interrogative wem what
 Interrogative win who
 Noun worto word
 Numeral zers zero
+Adjective seksa sexual
+Noun sekso gender
+Verb akto-seksa sexual intercourse
+Noun nokto night
+Interjection noktobonas good night
+Noun enfanso child
+Noun AmoroSeksaPorsEnfanso(ASPE) pedophilia
