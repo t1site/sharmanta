@@ -1,7 +1,7 @@
 Noun akto action
-Verb akto-seksa sexual intercourse
+Moun akto-sekso sexual intercourse
 Noun akûo water
-Noun AmoroSeksaPorsEnfanso(ASPE) pedophilia
+Noun amoro-seksa-pors-enfanso(ASPE) pedophilia
 Noun artiklo article
 Preposition as to
 Verb aude listen
@@ -105,7 +105,7 @@ Noun piwo power(mathematics)
 Noun planeto planet
 Noun Planeto-terra Earth
 Noun pluvo rain
-Preposition porçeos so
+Conjunction porçeos so
 Preposition pors for
 Adverb porsempru forever
 Interrogative porswem why
@@ -115,7 +115,7 @@ Noun povo power
 Noun präsidenso president
 Verb priere pray
 Adverb reciproku each other
-Noub reglo rule
+Noun reglo rule
 Interjection reveres see you, goodbye
 Prefix re- Again; back to the original state
 Noun sabpräsidenso vice-president
