@@ -142,3 +142,4 @@ Interrogative wem what
 Interrogative win who
 Noun worto word
 Numeral zers zero
+Verb aude listen
