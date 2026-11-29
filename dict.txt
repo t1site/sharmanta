@@ -98,7 +98,7 @@ Noun pano bread
 Verb pense think
 Verb perdone forgive
 Noun persono person, human
-Noun personois-povioes human rights
+Noun personoes-povioes human rights
 Preposition pirs by
 Conjunction pis ~ to the power of -
 Noun piwo power(mathematics)
