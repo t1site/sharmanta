@@ -1,5 +1,7 @@
 Noun akto action
+Verb akto-seksa sexual intercourse
 Noun akûo water
+Noun AmoroSeksaPorsEnfanso(ASPE) pedophilia
 Noun artiklo article
 Preposition as to
 Verb aude listen
@@ -35,6 +37,7 @@ Conjunction ekis as(comparison of equality)
 Noun ekspräsidenso previous-president
 Prefix eks- Previous; former
 Pronoun elo he, she
+Noun enfanso child
 Preposition entres between
 Conjunction es and
 Verb espêre hope
@@ -81,6 +84,8 @@ Noun mondo world
 Verb morire die
 Noun naçio nation
 Noun nasko birth
+Noun nokto night
+Interjection noktobonas good night
 Noun nomo name
 Function-word non not
 Numeral nous nine
@@ -119,6 +124,8 @@ Adjective santa holy, sacred
 Adjective sapienta wise
 Verb sauve save
 Noun seinjo lord
+Adjective seksa sexual
+Noun sekso gender
 Numeral seps seven
 Numeral siks six
 Noun sino sin, crime
@@ -145,10 +152,3 @@ Interrogative wem what
 Interrogative win who
 Noun worto word
 Numeral zers zero
-Adjective seksa sexual
-Noun sekso gender
-Verb akto-seksa sexual intercourse
-Noun nokto night
-Interjection noktobonas good night
-Noun enfanso child
-Noun AmoroSeksaPorsEnfanso(ASPE) pedophilia

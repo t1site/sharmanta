@@ -5,9 +5,19 @@
     "translation": "action"
   },
   {
+    "partOfSpeech": "Verb",
+    "word": "akto-seksa",
+    "translation": "sexual intercourse"
+  },
+  {
     "partOfSpeech": "Noun",
     "word": "akûo",
     "translation": "water"
+  },
+  {
+    "partOfSpeech": "Noun",
+    "word": "AmoroSeksaPorsEnfanso(ASPE)",
+    "translation": "pedophilia"
   },
   {
     "partOfSpeech": "Noun",
@@ -183,6 +193,11 @@
     "partOfSpeech": "Pronoun",
     "word": "elo",
     "translation": "he, she"
+  },
+  {
+    "partOfSpeech": "Noun",
+    "word": "enfanso",
+    "translation": "child"
   },
   {
     "partOfSpeech": "Preposition",
@@ -416,6 +431,16 @@
   },
   {
     "partOfSpeech": "Noun",
+    "word": "nokto",
+    "translation": "night"
+  },
+  {
+    "partOfSpeech": "Interjection",
+    "word": "noktobonas",
+    "translation": "good night"
+  },
+  {
+    "partOfSpeech": "Noun",
     "word": "nomo",
     "translation": "name"
   },
@@ -603,6 +628,16 @@
     "partOfSpeech": "Noun",
     "word": "seinjo",
     "translation": "lord"
+  },
+  {
+    "partOfSpeech": "Adjective",
+    "word": "seksa",
+    "translation": "sexual"
+  },
+  {
+    "partOfSpeech": "Noun",
+    "word": "sekso",
+    "translation": "gender"
   },
   {
     "partOfSpeech": "Numeral",
