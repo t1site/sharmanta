@@ -138,3 +138,7 @@ Interrogative wem what
 Interrogative win who
 Noun worto word
 Numeral zers zero
+Noun frazo sentence
+Noun egzamplo example
+Noub reglo rule
+Verb helpe help
