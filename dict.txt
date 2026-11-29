@@ -47,7 +47,7 @@ Verb guide guide, lead
 Verb helpe help
 Noun homo man
 Preposition ins in
-Adjective internaçio international
+Adjective internaçia international
 Pronoun jo I
 Noun jourçako everyday
 Adverb jourçaku daily
