@@ -2,6 +2,7 @@ Noun akto action
 Noun akûo water
 Noun artiklo article
 Preposition as to
+Verb aude listen
 Interjection âmen amen
 Adjective bona good
 Prefix cef- Main; leading; foremost; supreme
@@ -142,4 +143,3 @@ Interrogative wem what
 Interrogative win who
 Noun worto word
 Numeral zers zero
-Verb aude listen
