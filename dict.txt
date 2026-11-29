@@ -144,3 +144,4 @@ Interrogative wem what
 Interrogative win who
 Noun worto word
 Numeral zers zero
+Interjection reveres see you, goodbye
