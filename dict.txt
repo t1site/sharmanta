@@ -22,6 +22,7 @@ Verb dare give
 Preposition dedis from
 Numeral deks ten
 Numeral deks-diks hundred thousand
+Verb develope develop
 Noun digno dignity
 Numeral diks ten thousand
 Numeral diks-pis-duo hundred million
@@ -46,17 +47,21 @@ Conjunction es and
 Verb espêre hope
 Verb estae be
 Verb fare do, make
+Noun favoro favor
 Preposition finos until
 Noun fono sound
 Noun frateko brotherhood
 Noun frazo sentence
 Noun gloro glory
+Adjective granda big, large
+Verb grâtse thank
 Verb guide guide, lead
 Verb helpe help
 Noun homo man
 Preposition ins in
 Adjective internaçia international
 Suffix izmo ideology, religion, faction
+Noun Japano Japan
 Pronoun jo I
 Noun jourçako everyday
 Adverb jourçaku daily
@@ -87,6 +92,7 @@ Numeral mils thousand
 Numeral mils-diks ten million
 Prefix mis- Wrong; incorrect
 Noun mondo world
+Verb monste show, publish
 Verb morire die
 Noun naçio nation
 Noun nasko birth
@@ -115,7 +121,9 @@ Conjunction porçeos so
 Preposition pors for
 Adverb porsempru forever
 Interrogative porswem why
+Adverb pors-favoru please
 Verb pove can do
+Verb poveûtire practical
 Noun povio right, entitlement
 Noun povo power
 Noun präsidenso president
@@ -143,12 +151,14 @@ Noun statuo state
 Preposition surs on
 Noun telefono telephone
 Noun telefono-sapienta smartphone
+Noun tempo time
 Verb tente tempt
 Noun terro earth
 Numeral tres three
 Pronoun tuo you
 Adjective unimonda universal
 Numeral unos one
+Verb ûte use
 Verb vene come
 Verb vere see, look, watch, view
 Noun vonto will
@@ -158,13 +168,3 @@ Interrogative wem what
 Interrogative win who
 Noun worto word
 Numeral zers zero
-Noun favoro favor
-Adverb pors-favoru please
-Noun Japano Japan
-Adjective granda big, large
-Verb monste show, publish
-Verb ûte use
-Verb poveûtire practical
-Verb grâtse thank
-Noun tempo time
-Verb develope develop

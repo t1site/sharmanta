@@ -120,6 +120,11 @@
     "translation": "hundred thousand"
   },
   {
+    "partOfSpeech": "Verb",
+    "word": "develope",
+    "translation": "develop"
+  },
+  {
     "partOfSpeech": "Noun",
     "word": "digno",
     "translation": "dignity"
@@ -240,6 +245,11 @@
     "translation": "do, make"
   },
   {
+    "partOfSpeech": "Noun",
+    "word": "favoro",
+    "translation": "favor"
+  },
+  {
     "partOfSpeech": "Preposition",
     "word": "finos",
     "translation": "until"
@@ -263,6 +273,16 @@
     "partOfSpeech": "Noun",
     "word": "gloro",
     "translation": "glory"
+  },
+  {
+    "partOfSpeech": "Adjective",
+    "word": "granda",
+    "translation": "big, large"
+  },
+  {
+    "partOfSpeech": "Verb",
+    "word": "grâtse",
+    "translation": "thank"
   },
   {
     "partOfSpeech": "Verb",
@@ -293,6 +313,11 @@
     "partOfSpeech": "Suffix",
     "word": "izmo",
     "translation": "ideology, religion, faction"
+  },
+  {
+    "partOfSpeech": "Noun",
+    "word": "Japano",
+    "translation": "Japan"
   },
   {
     "partOfSpeech": "Pronoun",
@@ -446,6 +471,11 @@
   },
   {
     "partOfSpeech": "Verb",
+    "word": "monste",
+    "translation": "show, publish"
+  },
+  {
+    "partOfSpeech": "Verb",
     "word": "morire",
     "translation": "die"
   },
@@ -585,9 +615,19 @@
     "translation": "why"
   },
   {
+    "partOfSpeech": "Adverb",
+    "word": "pors-favoru",
+    "translation": "please"
+  },
+  {
     "partOfSpeech": "Verb",
     "word": "pove",
     "translation": "can do"
+  },
+  {
+    "partOfSpeech": "Verb",
+    "word": "poveûtire",
+    "translation": "practical"
   },
   {
     "partOfSpeech": "Noun",
@@ -725,6 +765,11 @@
     "translation": "smartphone"
   },
   {
+    "partOfSpeech": "Noun",
+    "word": "tempo",
+    "translation": "time"
+  },
+  {
     "partOfSpeech": "Verb",
     "word": "tente",
     "translation": "tempt"
@@ -753,6 +798,11 @@
     "partOfSpeech": "Numeral",
     "word": "unos",
     "translation": "one"
+  },
+  {
+    "partOfSpeech": "Verb",
+    "word": "ûte",
+    "translation": "use"
   },
   {
     "partOfSpeech": "Verb",
