@@ -1,7 +1,7 @@
 Noun akto action
 Noun akto-sekso sexual intercourse
 Noun akûo water
-Noun amoro-seksa-pors-enfanso(ASPE) pedophilia
+Noun amoro-seksa-pors-enfanso(ASPEo) pedophilia
 Noun artiklo article
 Preposition as to
 Verb aude listen
@@ -152,3 +152,8 @@ Interrogative wem what
 Interrogative win who
 Noun worto word
 Numeral zers zero
+Noun dokto doctorate
+Suffix -er a person who -
+Noun doktero doctor
+Noun mediçino medicine
+Noun mediçinero physician
