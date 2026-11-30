@@ -160,3 +160,4 @@ Noun worto word
 Numeral zers zero
 Noun favoro favor
 Adverb pors-favoru
+Noun Japano
