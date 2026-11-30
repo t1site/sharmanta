@@ -156,4 +156,5 @@ Interrogative wem what
 Interrogative win who
 Noun worto word
 Numeral zers zero
-Suffix -er a person who -
+Suffix er a person who -
+Suffix izmo ideology, religion, faction
