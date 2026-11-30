@@ -163,3 +163,4 @@ Adverb pors-favoru
 Noun Japano
 Adjective granda big, large
 Verb monste show, publish
+Verb ûte use
