@@ -29,6 +29,8 @@ Verb dire say
 Verb direporsoçite declare
 Noun direporsoçito declaration
 Preposition dis of
+Noun doktero doctor
+Noun dokto doctorate
 Interrogative dov where
 Numeral duos two
 Adjective egala equal
@@ -75,6 +77,8 @@ Adjective malbona bad
 Prefix mal- To make the opposite; opposite-making
 Verb mange eat
 Noun matero mother
+Noun mediçinero physician
+Noun mediçino medicine
 Verb mente mind
 Conjunction mes but
 Numeral mils thousand
@@ -152,8 +156,4 @@ Interrogative wem what
 Interrogative win who
 Noun worto word
 Numeral zers zero
-Noun dokto doctorate
 Suffix -er a person who -
-Noun doktero doctor
-Noun mediçino medicine
-Noun mediçinero physician

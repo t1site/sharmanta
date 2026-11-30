@@ -16,7 +16,7 @@
   },
   {
     "partOfSpeech": "Noun",
-    "word": "amoro-seksa-pors-enfanso(ASPE)",
+    "word": "amoro-seksa-pors-enfanso(ASPEo)",
     "translation": "pedophilia"
   },
   {
@@ -153,6 +153,16 @@
     "partOfSpeech": "Preposition",
     "word": "dis",
     "translation": "of"
+  },
+  {
+    "partOfSpeech": "Noun",
+    "word": "doktero",
+    "translation": "doctor"
+  },
+  {
+    "partOfSpeech": "Noun",
+    "word": "dokto",
+    "translation": "doctorate"
   },
   {
     "partOfSpeech": "Interrogative",
@@ -383,6 +393,16 @@
     "partOfSpeech": "Noun",
     "word": "matero",
     "translation": "mother"
+  },
+  {
+    "partOfSpeech": "Noun",
+    "word": "mediçinero",
+    "translation": "physician"
+  },
+  {
+    "partOfSpeech": "Noun",
+    "word": "mediçino",
+    "translation": "medicine"
   },
   {
     "partOfSpeech": "Verb",
@@ -768,5 +788,10 @@
     "partOfSpeech": "Numeral",
     "word": "zers",
     "translation": "zero"
+  },
+  {
+    "partOfSpeech": "Suffix",
+    "word": "-er",
+    "translation": "a person who -"
   }
 ]
