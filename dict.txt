@@ -161,3 +161,4 @@ Numeral zers zero
 Noun favoro favor
 Adverb pors-favoru
 Noun Japano
+Adjective granda big, large
