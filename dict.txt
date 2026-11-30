@@ -166,3 +166,5 @@ Verb monste show, publish
 Verb ûte use
 Verb poveûtire practical
 Verb grâtse thank
+Noun tempo time
+Verb develope develop
