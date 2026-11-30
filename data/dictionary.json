@@ -215,6 +215,11 @@
     "translation": "between"
   },
   {
+    "partOfSpeech": "Suffix",
+    "word": "er",
+    "translation": "a person who -"
+  },
+  {
     "partOfSpeech": "Conjunction",
     "word": "es",
     "translation": "and"
@@ -283,6 +288,11 @@
     "partOfSpeech": "Adjective",
     "word": "internaçia",
     "translation": "international"
+  },
+  {
+    "partOfSpeech": "Suffix",
+    "word": "izmo",
+    "translation": "ideology, religion, faction"
   },
   {
     "partOfSpeech": "Pronoun",
@@ -788,10 +798,5 @@
     "partOfSpeech": "Numeral",
     "word": "zers",
     "translation": "zero"
-  },
-  {
-    "partOfSpeech": "Suffix",
-    "word": "-er",
-    "translation": "a person who -"
   }
 ]

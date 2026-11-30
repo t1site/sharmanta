@@ -41,6 +41,7 @@ Prefix eks- Previous; former
 Pronoun elo he, she
 Noun enfanso child
 Preposition entres between
+Suffix er a person who -
 Conjunction es and
 Verb espêre hope
 Verb estae be
@@ -55,6 +56,7 @@ Verb helpe help
 Noun homo man
 Preposition ins in
 Adjective internaçia international
+Suffix izmo ideology, religion, faction
 Pronoun jo I
 Noun jourçako everyday
 Adverb jourçaku daily
@@ -156,5 +158,3 @@ Interrogative wem what
 Interrogative win who
 Noun worto word
 Numeral zers zero
-Suffix er a person who -
-Suffix izmo ideology, religion, faction
