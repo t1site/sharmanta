@@ -160,7 +160,7 @@ Noun worto word
 Numeral zers zero
 Noun favoro favor
 Adverb pors-favoru please
-Noun Japano
+Noun Japano Japan
 Adjective granda big, large
 Verb monste show, publish
 Verb ûte use
