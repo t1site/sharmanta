@@ -168,3 +168,5 @@ Interrogative wem what
 Interrogative win who
 Noun worto word
 Numeral zers zero
+Noun matano morning
+Interjection matanobonas good morning
