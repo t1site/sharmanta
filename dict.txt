@@ -83,6 +83,8 @@ Noun linguo language
 Adjective malbona bad
 Prefix mal- To make the opposite; opposite-making
 Verb mange eat
+Noun matano morning
+Interjection matanobonas good morning
 Noun matero mother
 Noun mediçinero physician
 Noun mediçino medicine
@@ -168,5 +170,3 @@ Interrogative wem what
 Interrogative win who
 Noun worto word
 Numeral zers zero
-Noun matano morning
-Interjection matanobonas good morning

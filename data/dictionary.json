@@ -426,6 +426,16 @@
   },
   {
     "partOfSpeech": "Noun",
+    "word": "matano",
+    "translation": "morning"
+  },
+  {
+    "partOfSpeech": "Interjection",
+    "word": "matanobonas",
+    "translation": "good morning"
+  },
+  {
+    "partOfSpeech": "Noun",
     "word": "matero",
     "translation": "mother"
   },
