@@ -155,7 +155,7 @@ Noun telefono telephone
 Noun televereo television
 Noun tempo time
 Verb tente tempt
-Noun Terra-praneto Earth
+Noun Terra-planeto Earth
 Noun terro earth
 Numeral tres three
 Pronoun tuo you
