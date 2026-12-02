@@ -6,11 +6,6 @@
   },
   {
     "partOfSpeech": "Noun",
-    "word": "akto-sekso",
-    "translation": "sexual intercourse"
-  },
-  {
-    "partOfSpeech": "Noun",
     "word": "akûo",
     "translation": "water"
   },
@@ -136,7 +131,7 @@
   },
   {
     "partOfSpeech": "Numeral",
-    "word": "diks-pis-duo",
+    "word": "diks-pis-duos",
     "translation": "hundred million"
   },
   {
@@ -596,11 +591,6 @@
   },
   {
     "partOfSpeech": "Noun",
-    "word": "Planeto-terra",
-    "translation": "Earth"
-  },
-  {
-    "partOfSpeech": "Noun",
     "word": "pluvo",
     "translation": "rain"
   },
@@ -700,6 +690,11 @@
     "translation": "wise"
   },
   {
+    "partOfSpeech": "Noun",
+    "word": "sapienta-telefono",
+    "translation": "smartphone"
+  },
+  {
     "partOfSpeech": "Verb",
     "word": "sauve",
     "translation": "save"
@@ -713,6 +708,11 @@
     "partOfSpeech": "Adjective",
     "word": "seksa",
     "translation": "sexual"
+  },
+  {
+    "partOfSpeech": "Noun",
+    "word": "seksa-akto",
+    "translation": "sexual intercourse"
   },
   {
     "partOfSpeech": "Noun",
@@ -771,8 +771,8 @@
   },
   {
     "partOfSpeech": "Noun",
-    "word": "telefono-sapienta",
-    "translation": "smartphone"
+    "word": "televereo",
+    "translation": "television"
   },
   {
     "partOfSpeech": "Noun",
@@ -783,6 +783,11 @@
     "partOfSpeech": "Verb",
     "word": "tente",
     "translation": "tempt"
+  },
+  {
+    "partOfSpeech": "Noun",
+    "word": "Terra-praneto",
+    "translation": "Earth"
   },
   {
     "partOfSpeech": "Noun",

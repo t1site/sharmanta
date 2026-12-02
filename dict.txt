@@ -1,5 +1,4 @@
 Noun akto action
-Noun seksa-akto sexual intercourse
 Noun akûo water
 Noun amoro-seksa-pors-enfanso(ASPEo) pedophilia
 Noun artiklo article
@@ -117,7 +116,6 @@ Preposition pirs by
 Conjunction pis ~ to the power of -
 Noun piwo power(mathematics)
 Noun planeto planet
-Noun Terra-praneto Earth
 Noun pluvo rain
 Conjunction porçeos so
 Preposition pors for
@@ -138,9 +136,11 @@ Noun sabpräsidenso vice-president
 Preposition sans without
 Adjective santa holy, sacred
 Adjective sapienta wise
+Noun sapienta-telefono smartphone
 Verb sauve save
 Noun seinjo lord
 Adjective seksa sexual
+Noun seksa-akto sexual intercourse
 Noun sekso gender
 Numeral seps seven
 Numeral siks six
@@ -152,9 +152,10 @@ Preposition sos under
 Noun statuo state
 Preposition surs on
 Noun telefono telephone
-Noun sapienta-telefono smartphone
+Noun televereo television
 Noun tempo time
 Verb tente tempt
+Noun Terra-praneto Earth
 Noun terro earth
 Numeral tres three
 Pronoun tuo you
@@ -170,4 +171,3 @@ Interrogative wem what
 Interrogative win who
 Noun worto word
 Numeral zers zero
-Noun televereo television
