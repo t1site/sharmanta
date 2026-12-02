@@ -1,5 +1,5 @@
 Noun akto action
-Noun akto-sekso sexual intercourse
+Noun seksa-akto sexual intercourse
 Noun akûo water
 Noun amoro-seksa-pors-enfanso(ASPEo) pedophilia
 Noun artiklo article
@@ -25,7 +25,7 @@ Numeral deks-diks hundred thousand
 Verb develope develop
 Noun digno dignity
 Numeral diks ten thousand
-Numeral diks-pis-duo hundred million
+Numeral diks-pis-duos hundred million
 Verb dire say
 Verb direporsoçite declare
 Noun direporsoçito declaration
@@ -117,7 +117,7 @@ Preposition pirs by
 Conjunction pis ~ to the power of -
 Noun piwo power(mathematics)
 Noun planeto planet
-Noun Planeto-terra Earth
+Noun Terra-praneto Earth
 Noun pluvo rain
 Conjunction porçeos so
 Preposition pors for
@@ -152,7 +152,7 @@ Preposition sos under
 Noun statuo state
 Preposition surs on
 Noun telefono telephone
-Noun telefono-sapienta smartphone
+Noun sapienta-telefono smartphone
 Noun tempo time
 Verb tente tempt
 Noun terro earth
@@ -170,3 +170,4 @@ Interrogative wem what
 Interrogative win who
 Noun worto word
 Numeral zers zero
+Noun televereo television
