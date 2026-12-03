@@ -650,6 +650,11 @@
     "translation": "pray"
   },
   {
+    "partOfSpeech": "Adjective",
+    "word": "pulcera",
+    "translation": "cute"
+  },
+  {
     "partOfSpeech": "Adverb",
     "word": "reciproku",
     "translation": "each other"
@@ -783,6 +788,11 @@
     "partOfSpeech": "Noun",
     "word": "televereo",
     "translation": "television"
+  },
+  {
+    "partOfSpeech": "Prefix",
+    "word": "tele-",
+    "translation": "remote, distant"
   },
   {
     "partOfSpeech": "Noun",
