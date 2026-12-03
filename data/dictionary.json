@@ -215,11 +215,6 @@
     "translation": "between"
   },
   {
-    "partOfSpeech": "Suffix",
-    "word": "er",
-    "translation": "a person who -"
-  },
-  {
     "partOfSpeech": "Conjunction",
     "word": "es",
     "translation": "and"
@@ -305,11 +300,6 @@
     "translation": "international"
   },
   {
-    "partOfSpeech": "Suffix",
-    "word": "izmo",
-    "translation": "ideology, religion, faction"
-  },
-  {
     "partOfSpeech": "Noun",
     "word": "Japano",
     "translation": "Japan"
@@ -353,6 +343,16 @@
     "partOfSpeech": "Conjunction",
     "word": "kis",
     "translation": "than"
+  },
+  {
+    "partOfSpeech": "Verb",
+    "word": "kompute",
+    "translation": "compute"
+  },
+  {
+    "partOfSpeech": "Noun",
+    "word": "komputilo",
+    "translation": "computer"
   },
   {
     "partOfSpeech": "Preposition",
@@ -750,6 +750,16 @@
     "translation": "society"
   },
   {
+    "partOfSpeech": "Noun",
+    "word": "sonilo",
+    "translation": "musical instrument"
+  },
+  {
+    "partOfSpeech": "Noun",
+    "word": "sono",
+    "translation": "sound"
+  },
+  {
     "partOfSpeech": "Preposition",
     "word": "sos",
     "translation": "under"
@@ -863,5 +873,30 @@
     "partOfSpeech": "Numeral",
     "word": "zers",
     "translation": "zero"
+  },
+  {
+    "partOfSpeech": "Suffix",
+    "word": "-eg",
+    "translation": "strong"
+  },
+  {
+    "partOfSpeech": "Suffix",
+    "word": "-ep",
+    "translation": "cute"
+  },
+  {
+    "partOfSpeech": "Suffix",
+    "word": "-er",
+    "translation": "a person who -"
+  },
+  {
+    "partOfSpeech": "Suffix",
+    "word": "-il",
+    "translation": "tool"
+  },
+  {
+    "partOfSpeech": "Suffix",
+    "word": "-izmo",
+    "translation": "ideology, religion, faction"
   }
 ]
