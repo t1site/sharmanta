@@ -178,3 +178,5 @@ Suffix -ep cute
 Suffix -er a person who -
 Suffix -il tool
 Suffix -izmo ideology, religion, faction
+Adjective pulcera cute
+Prefix tele- remote, distant
