@@ -1,5 +1,6 @@
 Noun akto action
 Noun akûo water
+Noun amorelo love
 Noun amoro-seksa-pors-enfanso(ASPEo) pedophilia
 Noun artiklo article
 Preposition as to
@@ -107,11 +108,14 @@ Numeral otos eight
 Conjunction ous or
 Noun padero father
 Noun pajo country
+Verb palpitare palpitate
 Noun pano bread
 Verb pense think
 Verb perdone forgive
 Noun persono person, human
 Noun personoes-povioes human rights
+Noun peurasperapalpitaraamorel heart-pounding romantic feeling mixed with fear and anticipation
+Noun peuro fear
 Preposition pirs by
 Conjunction pis ~ to the power of -
 Noun piwo power(mathematics)
@@ -152,6 +156,7 @@ Noun soçito society
 Noun sonilo musical instrument
 Noun sono sound
 Preposition sos under
+Noun spero hope
 Noun statuo state
 Preposition surs on
 Noun telefono telephone
@@ -176,13 +181,8 @@ Interrogative win who
 Noun worto word
 Numeral zers zero
 Suffix -eg strong
+Suffix -el feeling
 Suffix -ep cute
 Suffix -er a person who -
 Suffix -il tool
 Suffix -izmo ideology, religion, faction
-Suffix -el feeling
-Noun amorelo love
-Noun peuro fear
-Noun peurasperapalpitaraamorel heart-pounding romantic feeling mixed with fear and anticipation
-Noun spero hope
-Verb palpitare palpitate
