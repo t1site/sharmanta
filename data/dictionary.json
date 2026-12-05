@@ -245,6 +245,11 @@
     "translation": "favor"
   },
   {
+    "partOfSpeech": "Adjective",
+    "word": "feliça",
+    "translation": "happy"
+  },
+  {
     "partOfSpeech": "Preposition",
     "word": "finos",
     "translation": "until"
@@ -838,6 +843,11 @@
     "partOfSpeech": "Numeral",
     "word": "tres",
     "translation": "three"
+  },
+  {
+    "partOfSpeech": "Adjective",
+    "word": "trista",
+    "translation": "sad"
   },
   {
     "partOfSpeech": "Pronoun",

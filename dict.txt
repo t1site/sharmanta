@@ -47,6 +47,7 @@ Verb espêre hope
 Verb estae be
 Verb fare do, make
 Noun favoro favor
+Adjective feliça happy
 Preposition finos until
 Noun fono sound
 Noun frateko brotherhood
@@ -166,6 +167,7 @@ Verb tente tempt
 Noun Terra-planeto Earth
 Noun terro earth
 Numeral tres three
+Adjective trista sad
 Pronoun tuo you
 Adjective unimonda universal
 Numeral unos one
@@ -185,5 +187,3 @@ Suffix -ep cute
 Suffix -er a person who -
 Suffix -il tool
 Suffix -izmo ideology, religion, faction
-Adjective feliça happy
-Adjective trista sad
