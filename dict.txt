@@ -84,6 +84,7 @@ Verb libere be free
 Noun libero freedom, liberty
 Noun libro book
 Noun linguo language
+Noun lumeno light
 Adjective malbona bad
 Prefix mal- To make the opposite; opposite-making
 Verb mange eat
@@ -191,4 +192,3 @@ Suffix -ep cute
 Suffix -er a person who -
 Suffix -il tool
 Suffix -izmo ideology, religion, faction
-Noun lumeno light
