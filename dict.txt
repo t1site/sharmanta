@@ -135,7 +135,7 @@ Adverb porsempru forever
 Interrogative porswem why
 Adverb pors-favoru please
 Verb pove can do
-Verb poveûtire practical
+Adjective poveûtira practical
 Noun povio right, entitlement
 Noun povo power
 Noun präsidenso president
