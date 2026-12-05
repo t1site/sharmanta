@@ -192,3 +192,6 @@ Suffix -ep cute
 Suffix -er a person who -
 Suffix -il tool
 Suffix -izmo ideology, religion, faction
+Verb metire measure
+Verb kapablametire examine
+Noun kapablo ability, skill, proficiency
