@@ -190,3 +190,4 @@ Suffix -ep cute
 Suffix -er a person who -
 Suffix -il tool
 Suffix -izmo ideology, religion, faction
+Verb timere be afraid of
