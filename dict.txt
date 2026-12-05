@@ -169,6 +169,7 @@ Noun tempo time
 Verb tente tempt
 Noun Terra-planeto Earth
 Noun terro earth
+Verb timere be afraid of
 Numeral tres three
 Adjective trista sad
 Pronoun tuo you
@@ -190,4 +191,3 @@ Suffix -ep cute
 Suffix -er a person who -
 Suffix -il tool
 Suffix -izmo ideology, religion, faction
-Verb timere be afraid of
