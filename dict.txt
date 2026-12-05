@@ -187,3 +187,5 @@ Suffix -ep cute
 Suffix -er a person who -
 Suffix -il tool
 Suffix -izmo ideology, religion, faction
+Adjective inskolera angry
+Noun kolero bile, gall
