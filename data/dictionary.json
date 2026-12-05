@@ -306,6 +306,11 @@
   },
   {
     "partOfSpeech": "Adjective",
+    "word": "inskolera",
+    "translation": "angry"
+  },
+  {
+    "partOfSpeech": "Adjective",
     "word": "internaçia",
     "translation": "international"
   },
@@ -353,6 +358,11 @@
     "partOfSpeech": "Conjunction",
     "word": "kis",
     "translation": "than"
+  },
+  {
+    "partOfSpeech": "Noun",
+    "word": "kolero",
+    "translation": "bile, gall"
   },
   {
     "partOfSpeech": "Verb",
