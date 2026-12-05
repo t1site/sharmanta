@@ -36,6 +36,7 @@ Interrogative dov where
 Numeral duos two
 Adjective egala equal
 Noun egzamplo example
+Adjective ekçita exciting
 Conjunction ekis as(comparison of equality)
 Noun ekspräsidenso previous-president
 Prefix eks- Previous; former
@@ -189,4 +190,3 @@ Suffix -ep cute
 Suffix -er a person who -
 Suffix -il tool
 Suffix -izmo ideology, religion, faction
-Adjective ekçita exciting
