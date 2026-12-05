@@ -360,6 +360,16 @@
     "translation": "today"
   },
   {
+    "partOfSpeech": "Verb",
+    "word": "kapablametire",
+    "translation": "examine"
+  },
+  {
+    "partOfSpeech": "Noun",
+    "word": "kapablo",
+    "translation": "ability, skill, proficiency"
+  },
+  {
     "partOfSpeech": "Conjunction",
     "word": "kis",
     "translation": "than"
@@ -483,6 +493,11 @@
     "partOfSpeech": "Conjunction",
     "word": "mes",
     "translation": "but"
+  },
+  {
+    "partOfSpeech": "Verb",
+    "word": "metire",
+    "translation": "measure"
   },
   {
     "partOfSpeech": "Numeral",

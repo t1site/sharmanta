@@ -70,6 +70,8 @@ Noun jouro day
 Interjection jourobonas hello
 Noun jouroceo today
 Adverb jouroceu today
+Verb kapablametire examine
+Noun kapablo ability, skill, proficiency
 Conjunction kis than
 Noun kolero bile, gall
 Verb kompute compute
@@ -95,6 +97,7 @@ Noun mediçinero physician
 Noun mediçino medicine
 Verb mente mind
 Conjunction mes but
+Verb metire measure
 Numeral mils thousand
 Numeral mils-diks ten million
 Prefix mis- Wrong; incorrect
@@ -192,6 +195,3 @@ Suffix -ep cute
 Suffix -er a person who -
 Suffix -il tool
 Suffix -izmo ideology, religion, faction
-Verb metire measure
-Verb kapablametire examine
-Noun kapablo ability, skill, proficiency
