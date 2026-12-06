@@ -86,6 +86,7 @@ Verb libere be free
 Noun libero freedom, liberty
 Noun libro book
 Noun linguo language
+Adjective longa long
 Noun lumeno light
 Adjective malbona bad
 Prefix mal- To make the opposite; opposite-making
@@ -195,4 +196,3 @@ Suffix -ep cute
 Suffix -er a person who -
 Suffix -il tool
 Suffix -izmo ideology, religion, faction
-Adjective longa long
