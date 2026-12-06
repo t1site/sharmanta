@@ -41,7 +41,7 @@ Conjunction ekis as(comparison of equality)
 Noun ekspräsidenso previous-president
 Prefix eks- Previous; former
 Pronoun elo he, she
-Noun enfanso child
+Noun ido child
 Preposition entres between
 Conjunction es and
 Verb espêre hope
