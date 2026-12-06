@@ -197,6 +197,6 @@ Suffix -eg strong
 Suffix -el feeling
 Suffix -ep cute
 Suffix -er a person who -
+Suffix -id child, juvenile, offspring
 Suffix -il tool
 Suffix -izmo ideology, religion, faction
-Suffix -id child, juvenile, offspring

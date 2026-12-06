@@ -996,6 +996,11 @@
   },
   {
     "partOfSpeech": "Suffix",
+    "word": "-id",
+    "translation": "child, juvenile, offspring"
+  },
+  {
+    "partOfSpeech": "Suffix",
     "word": "-il",
     "translation": "tool"
   },
