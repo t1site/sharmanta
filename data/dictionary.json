@@ -215,11 +215,6 @@
     "translation": "he, she"
   },
   {
-    "partOfSpeech": "Noun",
-    "word": "enfanso",
-    "translation": "child"
-  },
-  {
     "partOfSpeech": "Preposition",
     "word": "entres",
     "translation": "between"
@@ -308,6 +303,11 @@
     "partOfSpeech": "Noun",
     "word": "homo",
     "translation": "man"
+  },
+  {
+    "partOfSpeech": "Noun",
+    "word": "ido",
+    "translation": "child"
   },
   {
     "partOfSpeech": "Preposition",

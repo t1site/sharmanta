@@ -41,7 +41,6 @@ Conjunction ekis as(comparison of equality)
 Noun ekspräsidenso previous-president
 Prefix eks- Previous; former
 Pronoun elo he, she
-Noun ido child
 Preposition entres between
 Conjunction es and
 Verb espêre hope
@@ -60,6 +59,7 @@ Verb grâtse thank
 Verb guide guide, lead
 Verb helpe help
 Noun homo man
+Noun ido child
 Preposition ins in
 Adjective inskolera angry
 Adjective internaçia international
