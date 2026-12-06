@@ -59,6 +59,7 @@ Verb grâtse thank
 Verb guide guide, lead
 Verb helpe help
 Noun homo man
+Noun mulo woman
 Noun ido child
 Preposition ins in
 Adjective inskolera angry
