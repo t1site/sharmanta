@@ -610,6 +610,11 @@
     "translation": "bread"
   },
   {
+    "partOfSpeech": "Noun",
+    "word": "pâxo",
+    "translation": "page"
+  },
+  {
     "partOfSpeech": "Verb",
     "word": "pense",
     "translation": "think"
@@ -928,6 +933,11 @@
     "partOfSpeech": "Verb",
     "word": "vere",
     "translation": "see, look, watch, view"
+  },
+  {
+    "partOfSpeech": "Noun",
+    "word": "villaxo",
+    "translation": "village"
   },
   {
     "partOfSpeech": "Noun",

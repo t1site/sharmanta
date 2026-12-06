@@ -120,6 +120,7 @@ Noun padero father
 Noun pajo country
 Verb palpitare palpitate
 Noun pano bread
+Noun pâxo page
 Verb pense think
 Verb perdone forgive
 Noun persono person, human
@@ -184,6 +185,7 @@ Numeral unos one
 Verb ûte use
 Verb vene come
 Verb vere see, look, watch, view
+Noun villaxo village
 Noun vonto will
 Interrogative wand when
 Interrogative want how many
@@ -197,5 +199,3 @@ Suffix -ep cute
 Suffix -er a person who -
 Suffix -il tool
 Suffix -izmo ideology, religion, faction
-Noun villaxo village
-Noun pâxo page
