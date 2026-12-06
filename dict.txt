@@ -46,6 +46,7 @@ Preposition entres between
 Conjunction es and
 Verb espêre hope
 Verb estae be
+Verb estinse exist
 Verb fare do, make
 Noun favoro favor
 Adjective feliça happy
@@ -196,4 +197,3 @@ Suffix -ep cute
 Suffix -er a person who -
 Suffix -il tool
 Suffix -izmo ideology, religion, faction
-Verb estinse exist

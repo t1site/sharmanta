@@ -241,6 +241,11 @@
   },
   {
     "partOfSpeech": "Verb",
+    "word": "estinse",
+    "translation": "exist"
+  },
+  {
+    "partOfSpeech": "Verb",
     "word": "fare",
     "translation": "do, make"
   },
