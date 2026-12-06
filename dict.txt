@@ -59,7 +59,6 @@ Verb grâtse thank
 Verb guide guide, lead
 Verb helpe help
 Noun homo man
-Noun mulo woman
 Noun ido child
 Preposition ins in
 Adjective inskolera angry
@@ -107,6 +106,7 @@ Prefix mis- Wrong; incorrect
 Noun mondo world
 Verb monste show, publish
 Verb morire die
+Noun mulo woman
 Noun naçio nation
 Noun nasko birth
 Noun nokto night
